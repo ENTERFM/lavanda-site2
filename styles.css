@@ -1,0 +1,272 @@
+/* ===== ПЕРЕМЕННЫЕ ===== */
+:root {
+    --lavender-100: #F3EEFF;
+    --lavender-200: #E9DDFF;
+    --lavender-300: #D8B4FE;
+    --lavender-400: #C4B5FD;
+    --lavender-500: #A78BFA;
+    --lavender-600: #8B5CF6;
+    --lavender-700: #6D28D9;
+
+    --bg: #F3EFF9;
+    --text: #2D2A32;
+    --text-muted: #6B6675;
+    --card-bg: #FFFFFF;
+    --dark-btn: #1F1A2B;
+
+    --radius: 20px;
+    --radius-sm: 14px;
+    --shadow-sm: 0 2px 8px rgba(139, 92, 246, 0.08);
+    --shadow-md: 0 8px 24px rgba(139, 92, 246, 0.12);
+    --shadow-lg: 0 16px 40px rgba(139, 92, 246, 0.18);
+
+    --font-serif: 'Cormorant Garamond', serif;
+    --font-script: 'Marck Script', cursive;
+    --font-sans: 'Manrope', system-ui, sans-serif;
+}
+
+/* ===== СБРОС ===== */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { height: 100%; }
+body {
+    font-family: var(--font-sans);
+    color: var(--text);
+    /* спокойный фон СНАРУЖИ карточки — без сирени */
+    background: linear-gradient(180deg, #F6F2FB 0%, #EDE6F7 100%);
+    min-height: 100vh;
+    padding: 24px 16px 40px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+/* ===== КАРТОЧКА ===== */
+.card {
+    position: relative;
+    width: 100%;
+    max-width: 480px;
+    background: var(--card-bg);
+    border-radius: 28px;
+    box-shadow: var(--shadow-lg);
+    overflow: hidden;
+    animation: fadeUp 0.8s ease-out;
+}
+
+/* СИРЕНЬ ВНУТРИ БЕЛОГО ФОНА КАРТОЧКИ (фото 2) */
+/* Меняется тут: url(...) — картинка; opacity — насколько заметно */
+.card::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    background: url('img/lilac.png') center / cover no-repeat;
+    opacity: 0.14;          /* <-- сила сирени на белом фоне */
+    pointer-events: none;
+}
+
+/* весь контент карточки — поверх сирени */
+.header, .reviews, .links, .footer {
+    position: relative;
+    z-index: 1;
+}
+
+@keyframes fadeUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ===== ШАПКА ===== */
+.hero { position: relative; }
+
+.banner {
+    width: 100%;
+    height: 240px;
+    overflow: hidden;
+    border-bottom-left-radius: 24px;
+    border-bottom-right-radius: 24px;
+}
+.banner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.avatar {
+    position: absolute;
+    left: 50%;
+    bottom: -56px;                 /* аватар наезжает на нижний край баннера */
+    transform: translateX(-50%);
+    width: 112px;
+    height: 112px;
+    border-radius: 50%;
+    background: var(--card-bg);
+    border: 4px solid #fff;
+    box-shadow: var(--shadow-md);
+    overflow: hidden;
+    z-index: 2;
+}
+.avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.brand-name {
+    margin-top: 72px;
+    font-family: var(--font-script);
+    font-size: 56px;
+    font-weight: 400;
+    color: var(--lavender-600);
+    text-align: center;
+    line-height: 1;
+}
+
+.tagline {
+    margin: 12px 24px 28px;
+    font-family: var(--font-serif);
+    font-size: 17px;
+    font-weight: 400;
+    font-style: italic;
+    color: var(--text-muted);
+    text-align: center;
+    line-height: 1.45;
+}
+
+/* ===== БЛОК ОТЗЫВОВ ===== */
+.reviews {
+    margin: 0 20px 20px;
+    padding: 24px;
+    background: linear-gradient(135deg, rgba(243,238,255,0.92) 0%, rgba(233,221,255,0.92) 100%);
+    border-radius: var(--radius);
+    text-align: center;
+}
+.reviews-title {
+    font-family: var(--font-serif);
+    font-size: 24px;
+    font-weight: 500;
+    color: var(--text);
+    margin-bottom: 8px;
+}
+.reviews-text {
+    font-size: 14px;
+    color: var(--text-muted);
+    line-height: 1.5;
+    margin-bottom: 18px;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+    padding: 14px 20px;
+    border-radius: var(--radius-sm);
+    font-family: var(--font-sans);
+    font-size: 15px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    cursor: pointer;
+    border: none;
+}
+.btn:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); }
+.btn:active { transform: translateY(0); }
+
+.btn-dark { background: var(--dark-btn); color: #fff; }
+.ya-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 22px;
+    height: 22px;
+    background: #FC3F1D;
+    color: #fff;
+    border-radius: 50%;
+    font-size: 13px;
+    font-weight: 700;
+    font-family: var(--font-sans);
+}
+
+/* ===== ССЫЛКИ ===== */
+.links {
+    padding: 0 20px 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.link-card {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 14px 16px;
+    /* слегка «стеклянные» кнопки: сирень угадывается, текст читается */
+    background: rgba(255, 255, 255, 0.78);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    border: 1px solid #F0EAF8;
+    border-radius: var(--radius-sm);
+    text-decoration: none;
+    color: var(--text);
+    box-shadow: var(--shadow-sm);
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+.link-card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+    border-color: var(--lavender-300);
+}
+.link-card:active { transform: translateY(0); }
+
+.link-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 10px;
+    flex-shrink: 0;
+}
+.link-icon svg { width: 20px; height: 20px; }
+
+.link-icon.telegram { background: #E3F2FD; color: #2AABEE; }
+.link-icon.vk        { background: #E8F0FE; color: #0077FF; }
+.link-icon.instagram {
+    background: linear-gradient(45deg, #FEDA75, #FA7E1E, #D62976, #962FBF, #4F5BD5);
+    color: #fff;
+}
+.link-icon.clock     { background: var(--lavender-100); color: var(--lavender-600); }
+.link-icon.phone     { background: #E8F5E9; color: #2E7D32; }
+
+.link-text {
+    flex: 1;
+    font-size: 15px;
+    font-weight: 500;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+.info-label { font-size: 12px; color: var(--text-muted); font-weight: 400; }
+.info-value { font-size: 15px; font-weight: 600; color: var(--text); }
+
+.link-arrow {
+    font-size: 22px;
+    color: var(--lavender-400);
+    line-height: 1;
+    margin-left: auto;
+}
+
+.info-card { cursor: default; }
+.info-card:hover { transform: none; box-shadow: var(--shadow-sm); border-color: #F0EAF8; }
+
+/* ===== ФУТЕР ===== */
+.footer {
+    text-align: center;
+    padding: 0 20px 24px;
+    font-size: 12px;
+    color: var(--text-muted);
+    letter-spacing: 0.3px;
+}

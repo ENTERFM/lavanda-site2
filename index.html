@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<!-- РЕДАКТИРУЙТЕ ВСЁ ПРЯМО ЗДЕСЬ — комментарии подскажут, что менять -->
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лаванда — цветочная мастерская</title>
+    <meta name="description" content="Цветочная мастерская Лаванда — букеты, созданные с любовью и вниманием к деталям.">
+    <link rel="icon" href="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💐</text></svg>">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Manrope:wght@400;500;600;700&family=Marck+Script&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <main class="card">
+
+        <!-- ===== ШАПКА ===== -->
+        <header class="header">
+
+            <!-- БАННЕР + АВАТАР в одном блоке, чтобы аватар наезжал на баннер, а не на текст -->
+            <div class="hero">
+                <!-- БАННЕР: замени img/banner.jpg на своё фото -->
+                <div class="banner">
+                    <img src="img/banner.jpg" alt="Цветочная мастерская Лаванда">
+                </div>
+                <!-- АВАТАР: замени img/avatar.png на своё фото -->
+                <div class="avatar">
+                    <img src="img/avatar.png" alt="Логотип Лаванда">
+                </div>
+            </div>
+
+            <!-- НАЗВАНИЕ -->
+            <h1 class="brand-name">Лаванда</h1>
+
+            <!-- СЛОГАН: меняй текст здесь -->
+            <p class="tagline">В нашей мастерской каждый букет — маленькая история, созданная с любовью и вниманием к деталям.</p>
+        </header>
+
+        <!-- ===== БЛОК ОТЗЫВОВ ===== -->
+        <section class="reviews">
+            <h2 class="reviews-title">Оцените нас на картах</h2>
+            <p class="reviews-text">Будем благодарны за вашу оценку и честный отзыв. Спасибо, что выбираете нас!</p>
+            <!-- ССЫЛКА ЯНДЕКС КАРТ — заменить здесь -->
+            <a class="btn btn-dark" href="https://yandex.ru/maps/org/tsvety/99504542483?si=tx8kaxtg9q4mhyqbqe5rb3zk8m" target="_blank" rel="noopener">
+                <span class="ya-icon">Я</span>
+                <span>Отзыв в Яндекс Картах</span>
+            </a>
+        </section>
+
+               <!-- ===== КОНТАКТЫ И СОЦСЕТИ ===== -->
+        <section class="links">
+            <!-- ССЫЛКА TELEGRAM — заменить здесь -->
+            <a class="link-card" href="https://t.me/lavanda_flower_chaik" target="_blank" rel="noopener">
+                <span class="link-icon telegram">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>
+                </span>
+                <span class="link-text">Наш Telegram</span>
+                <span class="link-arrow">›</span>
+            </a>
+
+            <!-- ССЫЛКА ВК — заменить здесь -->
+            <a class="link-card" href="https://vk.ru/chaiklavanda" target="_blank" rel="noopener">
+                <span class="link-icon vk">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.785 16.241s.288-.032.436-.194c.136-.148.132-.427.132-.427s-.02-1.304.587-1.496c.598-.189 1.367 1.26 2.182 1.817.617.423 1.085.331 1.085.331l2.182-.03s1.14-.071.6-.964c-.045-.074-.32-.667-1.644-1.886-1.386-1.277-1.2-1.07.468-3.288.802-1.069 1.122-1.724 1.024-2.003-.094-.266-.676-.196-.676-.196l-2.45.015s-.182-.025-.317.056c-.131.079-.216.263-.216.263s-.388 1.034-.906 1.916c-1.092 1.858-1.529 1.957-1.708 1.841-.417-.271-.313-1.086-.313-1.663 0-1.808.274-2.562-.533-2.758-.268-.065-.464-.108-1.148-.115-.878-.009-1.623.003-2.044.209-.281.138-.498.444-.367.462.163.022.532.1.728.365.253.343.244 1.115.244 1.115s.145 2.13-.34 2.393c-.333.182-.79-.189-1.77-1.886-.502-.87-.88-1.828-.88-1.828s-.073-.178-.203-.274c-.158-.116-.378-.153-.378-.153l-2.327.015s-.35.01-.478.162c-.114.135-.009.413-.009.413s1.837 4.3 3.92 6.468c1.907 1.987 4.072 1.856 4.072 1.856h.982z"/></svg>
+                </span>
+                <span class="link-text">Сообщество в ВК</span>
+                <span class="link-arrow">›</span>
+            </a>
+
+            <!-- ССЫЛКА INSTAGRAM — заменить здесь -->
+            <a class="link-card" href="https://www.instagram.com/lavanda_flowers_chaik/" target="_blank" rel="noopener">
+                <span class="link-icon instagram">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+                </span>
+                <span class="link-text">Мы в Instagram</span>
+                <span class="link-arrow">›</span>
+            </a>
+
+            <!-- ССЫЛКА ТЕПЛИЧНОЕ ХОЗЯЙСТВО ВК — заменить здесь (теперь под Instagram) -->
+            <a class="link-card" href="https://vk.ru/lavandachaikovskiy" target="_blank" rel="noopener">
+                <span class="link-icon vk">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.785 16.241s.288-.032.436-.194c.136-.148.132-.427.132-.427s-.02-1.304.587-1.496c.598-.189 1.367 1.26 2.182 1.817.617.423 1.085.331 1.085.331l2.182-.03s1.14-.071.6-.964c-.045-.074-.32-.667-1.644-1.886-1.386-1.277-1.2-1.07.468-3.288.802-1.069 1.122-1.724 1.024-2.003-.094-.266-.676-.196-.676-.196l-2.45.015s-.182-.025-.317.056c-.131.079-.216.263-.216.263s-.388 1.034-.906 1.916c-1.092 1.858-1.529 1.957-1.708 1.841-.417-.271-.313-1.086-.313-1.663 0-1.808.274-2.562-.533-2.758-.268-.065-.464-.108-1.148-.115-.878-.009-1.623.003-2.044.209-.281.138-.498.444-.367.462.163.022.532.1.728.365.253.343.244 1.115.244 1.115s.145 2.13-.34 2.393c-.333.182-.79-.189-1.77-1.886-.502-.87-.88-1.828-.88-1.828s-.073-.178-.203-.274c-.158-.116-.378-.153-.378-.153l-2.327.015s-.35.01-.478.162c-.114.135-.009.413-.009.413s1.837 4.3 3.92 6.468c1.907 1.987 4.072 1.856 4.072 1.856h.982z"/></svg>
+                </span>
+                <span class="link-text">Тепличное хозяйство в ВК</span>
+                <span class="link-arrow">›</span>
+            </a>
+
+            <!-- Режим работы (НЕ кликабельный) -->
+            <div class="link-card info-card">
+                <span class="link-icon clock">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="10"/>
+                        <polyline points="12 6 12 12 16 14"/>
+                    </svg>
+                </span>
+                <span class="link-text">
+                    <span class="info-label">Режим работы</span>
+                    <span class="info-value">Ежедневно с 8:00 до 21:00</span>
+                </span>
+            </div>
+
+            <!-- ТЕЛЕФОН — заменить здесь -->
+            <a class="link-card" href="tel:+79960839693">
+                <span class="link-icon phone">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/>
+                    </svg>
+                </span>
+                <span class="link-text">Позвонить</span>
+                <span class="link-arrow">›</span>
+            </a>
+        </section>
+
+        <footer class="footer">© Лаванда · Цветочная мастерская</footer>
+    </main>
+
+</body>
+</html>
