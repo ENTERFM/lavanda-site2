@@ -36,7 +36,6 @@ html, body { height: 100%; }
 body {
   font-family: var(--font-sans);
   color: var(--text);
-  /* спокойный фон СНАРУЖИ карточки — без сирени */
   background: linear-gradient(180deg, #F6F2FB 0%, #EDE6F7 100%);
   min-height: 100vh;
   padding: 24px 16px 40px;
@@ -57,8 +56,8 @@ body {
   animation: fadeUp 0.8s ease-out;
 }
 
-/* Сирень ВНУТРИ белого фона карточки (фото 2).
-   Меняется тут: url(...) — картинка, opacity — насколько заметно. */
+/* Сирень внутри белого фона карточки.
+   url(...) — картинка, opacity — насколько заметно. */
 .card::before {
   content: '';
   position: absolute;
@@ -93,6 +92,7 @@ body {
   overflow: hidden;
   border-bottom-left-radius: 24px;
   border-bottom-right-radius: 24px;
+  background: var(--lavender-100); /* если фото нет — не будет дыры */
 }
 .banner img {
   width: 100%;
@@ -109,7 +109,7 @@ body {
   width: 112px;
   height: 112px;
   border-radius: 50%;
-  background: var(--card-bg);
+  background: var(--lavender-100); /* если фото нет — не будет дыры */
   border: 4px solid #fff;
   box-shadow: var(--shadow-md);
   overflow: hidden;
@@ -231,7 +231,6 @@ body {
   align-items: center;
   gap: 14px;
   padding: 14px 16px;
-  /* слегка «стеклянные» кнопки: сирень угадывается, текст читается */
   background: rgba(255, 255, 255, 0.78);
   backdrop-filter: blur(6px);
   -webkit-backdrop-filter: blur(6px);
@@ -265,8 +264,8 @@ body {
   background: linear-gradient(45deg, #FEDA75, #FA7E1E, #D62976, #962FBF, #4F5BD5);
   color: #fff;
 }
-.link-icon.market    { background: #FCE7F3; color: #EC4899; } /* VK Маркет — букеты */
-.link-icon.garden    { background: #E8F5E9; color: #2E7D32; } /* тепличное хозяйство */
+.link-icon.market    { background: #FCE7F3; color: #EC4899; }
+.link-icon.garden    { background: #E8F5E9; color: #2E7D32; }
 .link-icon.clock     { background: var(--lavender-100); color: var(--lavender-600); }
 .link-icon.phone     { background: #E8F5E9; color: #2E7D32; }
 
