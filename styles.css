@@ -23,16 +23,8 @@
 }
 
 /* ===== СБРОС ===== */
-*,
-*::before,
-*::after {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-}
-
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 html, body { height: 100%; }
-
 body {
   font-family: var(--font-sans);
   color: var(--text);
@@ -55,28 +47,20 @@ body {
   overflow: hidden;
   animation: fadeUp 0.8s ease-out;
 }
-
-/* Сирень внутри белого фона карточки */
+/* сирень ВНУТРИ белого фона карточки — меняется url() и opacity */
 .card::before {
   content: '';
   position: absolute;
   inset: 0;
   z-index: 0;
   background: url('img/lilac.png') center / cover no-repeat;
-  opacity: 0.14;
+  opacity: 0.14; /* <-- сила сирени на белом фоне */
   pointer-events: none;
 }
-
-/* весь контент карточки — поверх сирени */
-.hero,
-.reviews,
-.links,
-.section-label,
-.footer {
+.header, .hero, .reviews, .links, .section-label, .footer {
   position: relative;
   z-index: 1;
 }
-
 @keyframes fadeUp {
   from { opacity: 0; transform: translateY(20px); }
   to   { opacity: 1; transform: translateY(0); }
@@ -84,22 +68,14 @@ body {
 
 /* ===== ШАПКА ===== */
 .hero { position: relative; }
-
 .banner {
   width: 100%;
   height: 240px;
   overflow: hidden;
   border-bottom-left-radius: 24px;
   border-bottom-right-radius: 24px;
-  background: var(--lavender-100);
 }
-.banner img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  display: block;
-}
-
+.banner img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .avatar {
   position: absolute;
   left: 50%;
@@ -114,13 +90,7 @@ body {
   overflow: hidden;
   z-index: 2;
 }
-.avatar img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  display: block;
-}
-
+.avatar img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .brand-name {
   margin-top: 72px;
   font-family: var(--font-script);
@@ -130,7 +100,6 @@ body {
   text-align: center;
   line-height: 1;
 }
-
 .tagline {
   margin: 12px 24px 28px;
   font-family: var(--font-serif);
@@ -163,11 +132,7 @@ body {
   line-height: 1.5;
   margin-bottom: 18px;
 }
-.review-btns {
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-}
+.review-btns { display: flex; flex-direction: column; gap: 10px; }
 
 .btn {
   display: inline-flex;
@@ -185,9 +150,9 @@ body {
   cursor: pointer;
   border: none;
 }
-.btn:hover  { transform: translateY(-2px); box-shadow: var(--shadow-md); }
+.btn:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); }
 .btn:active { transform: translateY(0); }
-.btn-dark   { background: var(--dark-btn); color: #fff; }
+.btn-dark { background: var(--dark-btn); color: #fff; }
 
 /* иконки геосервисов на тёмных кнопках */
 .map-icon {
@@ -246,7 +211,6 @@ body {
   border-color: var(--lavender-300);
 }
 .link-card:active { transform: translateY(0); }
-
 .link-icon {
   display: flex;
   align-items: center;
@@ -257,17 +221,16 @@ body {
   flex-shrink: 0;
 }
 .link-icon svg { width: 20px; height: 20px; }
-.link-icon.telegram  { background: #E3F2FD; color: #2AABEE; }
-.link-icon.vk        { background: #E8F0FE; color: #0077FF; }
+.link-icon.telegram { background: #E3F2FD; color: #2AABEE; }
+.link-icon.vk       { background: #E8F0FE; color: #0077FF; }
 .link-icon.instagram {
   background: linear-gradient(45deg, #FEDA75, #FA7E1E, #D62976, #962FBF, #4F5BD5);
   color: #fff;
 }
-.link-icon.market    { background: #FCE7F3; color: #EC4899; }
-.link-icon.garden    { background: #E8F5E9; color: #2E7D32; }
-.link-icon.clock     { background: var(--lavender-100); color: var(--lavender-600); }
-.link-icon.phone     { background: #E8F5E9; color: #2E7D32; }
-
+.link-icon.market { background: #FCE7F3; color: #EC4899; } /* VK Маркет — букеты */
+.link-icon.garden { background: #E8F5E9; color: #2E7D32; } /* тепличное хозяйство */
+.link-icon.clock  { background: var(--lavender-100); color: var(--lavender-600); }
+.link-icon.phone  { background: #E8F5E9; color: #2E7D32; }
 .link-text {
   flex: 1;
   font-size: 15px;
@@ -278,14 +241,12 @@ body {
 }
 .info-label { font-size: 12px; color: var(--text-muted); font-weight: 400; }
 .info-value { font-size: 15px; font-weight: 600; color: var(--text); }
-
 .link-arrow {
   font-size: 22px;
   color: var(--lavender-400);
   line-height: 1;
   margin-left: auto;
 }
-
 .info-card { cursor: default; }
 .info-card:hover { transform: none; box-shadow: var(--shadow-sm); border-color: #F0EAF8; }
 
